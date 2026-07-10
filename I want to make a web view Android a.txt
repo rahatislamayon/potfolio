@@ -1,0 +1,4 @@
+I want to make a web view Android app. This is the website I want to view in android app,This is the link of website. : https://tv.tflix.app/
+I am creating a Project in Android Studio. I am attaching the Screenshot of my project file structure.|
+
+C:\Users\USER\AndroidStudioProjects\Livesports\app\build\outputs\apk\debug

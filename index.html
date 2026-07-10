@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Rahat Islam Ayon — Developer, Creator & Guitarist</title>
+  <meta name="description"
+    content="CS Student at UIU, passionate about Python, Java, AI, and web development. Building projects that solve real-world problems.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Md. Rahat Islam Ayon">
+  <meta name="keywords"
+    content="Rahat Islam Ayon, developer, programmer, Bangladesh, UIU, portfolio, cycling, Python, Java, AI">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rahat Islam Ayon — Developer, Creator & Guitarist">
+  <meta property="og:description"
+    content="CS Student at UIU, passionate about Python, Java, AI, and web development. Building projects that solve real-world problems.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/rahat-avatar.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rahat Islam Ayon — Developer, Creator & Guitarist">
+  <meta name="twitter:description" content="CS Student at UIU. Developer, creator, and guitarist from Bangladesh.">
+  <meta name="twitter:site" content="@Rahatislamayon_">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Floating Particles -->
+  <canvas class="particles-canvas" id="particles" aria-hidden="true"></canvas>
+
+  <!-- Grain Overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ========================================
+       NAVIGATION
+       ======================================== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#home">
+        <img src="images/rahat-avatar.jpg" alt="Rahat Islam Ayon" class="nav-avatar" loading="eager">
+        <span class="nav-name">Rahat Islam Ayon</span>
+        <span class="nav-title">Developer · Creator</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#life">Life</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <span class="nav-title" id="local-time" style="margin-left:0"></span>
+        <a class="nav-cta magnetic-btn" href="#contact">Get in touch →</a>
+      </div>
+
+      <button class="nav-hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="nav-mobile">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#life">Life</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-mobile-cta">Get in touch →</a>
+  </div>
+
+  <!-- ========================================
+       MAIN CONTENT
+       ======================================== -->
+  <main>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column -->
+          <div class="reveal">
+            <span class="hero-status">
+              <span class="status-dot">
+                <span class="status-dot-inner"></span>
+                <span class="status-dot-ping"></span>
+              </span>
+              CS Student at UIU — Open to opportunities
+            </span>
+
+            <h1 class="hero-heading">
+              <span>Human.<br></span>
+              <span>Learner.<br></span>
+              <span class="accent typewriter">Cyclist.</span>
+            </h1>
+
+            <p class="hero-desc">
+              Passionate about building software that solves real-world problems. Exploring Python, Java, AI, and web
+              technologies — one project at a time.
+            </p>
+          </div>
+
+          <!-- Right Column -->
+          <div>
+            <div class="hero-photo-wrapper">
+              <div class="hero-photo-container">
+                <div class="hero-photo-inner reveal-wipe">
+                  <img src="images/rahat-avatar.jpg" alt="Rahat Islam Ayon" class="hero-photo" loading="eager">
+                </div>
+                <div class="hero-photo-border"></div>
+                <div class="hero-photo-accent"></div>
+              </div>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <div class="hero-stat-value">18+</div>
+                <span class="hero-stat-label">Repositories</span>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-value">83+</div>
+                <span class="hero-stat-label">Contributions</span>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-value">5+</div>
+                <span class="hero-stat-label">Languages</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ticker -->
+        <div class="ticker-wrapper reveal reveal-delay-3">
+          <div class="ticker-track">
+            <span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; exploring AI & automation<span
+                  class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; building background-remover tool<span
+                  class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; tuition calculator for UIU<span
+                  class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; weekend cycling through the
+                countryside<span class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; status: deep-work-mode<span
+                  class="ticker-sep">/</span></span>
+            </span>
+            <span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; exploring AI & automation<span
+                  class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; building background-remover tool<span
+                  class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; tuition calculator for UIU<span
+                  class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; weekend cycling through the
+                countryside<span class="ticker-sep">/</span></span>
+              <span class="ticker-item"><span class="ticker-accent">Log</span>&gt; status: deep-work-mode<span
+                  class="ticker-sep">/</span></span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hair-rule">
+
+    <!-- ======== ABOUT ======== -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-label reveal">
+          <span class="section-num">01 / About</span>
+          <span class="section-title">Who I Am</span>
+        </div>
+
+        <!-- Hover-Expand Bento Cards -->
+        <div class="bento-expand reveal" id="bento-expand">
+
+          <!-- Card 1: Background (Active by default) -->
+          <article class="bento-card active" data-bento="0">
+            <div class="bento-card-border"></div>
+            <div class="bento-card-content">
+              <!-- Active State: Text content -->
+              <div class="bento-active-state">
+                <div class="bento-text-body">
+                  <span class="bento-label">Background</span>
+                  <h3>CS Student at United International University</h3>
+                  <p>I'm a dedicated Computer Science student from Bangladesh with a strong passion for software development, AI, and problem-solving. I love creating innovative solutions to real-world problems and continuously learning new technologies.</p>
+                </div>
+                <div class="bento-text-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"/></svg>
+                </div>
+              </div>
+              <!-- Inactive State: Icon + Title -->
+              <div class="bento-inactive-state">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"/></svg>
+                <span>Background</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Focus Areas -->
+          <article class="bento-card" data-bento="1">
+            <div class="bento-card-border"></div>
+            <div class="bento-card-content">
+              <div class="bento-active-state">
+                <div class="bento-text-body">
+                  <span class="bento-label">Focus Areas</span>
+                  <h3>Building practical tools with Python, Java & Web Tech</h3>
+                  <p>From AI-powered image generators to browser extensions that mask sensitive data — I build projects that people can actually use. Currently diving deeper into machine learning and automation workflows.</p>
+                </div>
+                <div class="bento-text-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+              </div>
+              <div class="bento-inactive-state">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span>Focus</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Currently -->
+          <article class="bento-card" data-bento="2">
+            <div class="bento-card-border"></div>
+            <div class="bento-card-content">
+              <div class="bento-active-state">
+                <div class="bento-text-body">
+                  <span class="bento-label">Currently</span>
+                  <h3>Learning & Building</h3>
+                  <p>Exploring advanced Python, Java design patterns, and web frameworks while shipping side projects every month.</p>
+                </div>
+                <div class="bento-text-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+              </div>
+              <div class="bento-inactive-state">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Currently</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: AI & Automation -->
+          <article class="bento-card" data-bento="3">
+            <div class="bento-card-border"></div>
+            <div class="bento-card-content">
+              <div class="bento-active-state">
+                <div class="bento-text-body">
+                  <span class="bento-label">Interests</span>
+                  <h3>AI & Automation</h3>
+                  <p>Text-to-image generation, background removal tools, and building smarter workflows with code.</p>
+                </div>
+                <div class="bento-text-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.57-3.25 3.93A2 2 0 0 0 11 12v1"/><path d="M9 6a4 4 0 0 0-4 4c0 1.95 1.4 3.57 3.25 3.93A2 2 0 0 1 10 16v1"/><circle cx="12" cy="20" r="2"/></svg>
+                </div>
+              </div>
+              <div class="bento-inactive-state">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.57-3.25 3.93A2 2 0 0 0 11 12v1"/><path d="M9 6a4 4 0 0 0-4 4c0 1.95 1.4 3.57 3.25 3.93A2 2 0 0 1 10 16v1"/><circle cx="12" cy="20" r="2"/></svg>
+                <span>AI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Cycling & Outdoors -->
+          <article class="bento-card" data-bento="4">
+            <div class="bento-card-border"></div>
+            <div class="bento-card-content">
+              <div class="bento-active-state">
+                <div class="bento-text-body">
+                  <span class="bento-label">Beyond Code</span>
+                  <h3>Cycling & Outdoors</h3>
+                  <p>On weekends, you'll find me out on my bike exploring the countryside — it clears my mind and keeps the creativity flowing.</p>
+                </div>
+                <div class="bento-text-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3.5-3.5 2.5-2.5 5 3.5h3"/></svg>
+                </div>
+              </div>
+              <div class="bento-inactive-state">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3.5-3.5 2.5-2.5 5 3.5h3"/></svg>
+                <span>Cycling</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PROJECTS ======== -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <div class="section-label" style="margin-bottom: 40px;">
+              <span class="section-num">02 / Projects</span>
+              <span class="section-title">Selected work</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagonal-carousel-section reveal">
+          <!-- Left: Project details panel -->
+          <div class="dc-details-panel">
+            <h2 class="projects-heading">
+              Real projects that solve real problems.
+              <span class="muted">Six that say the most.</span>
+            </h2>
+
+            <div class="dc-project-info" id="dc-project-info">
+              <div class="dc-project-counter">
+                <span class="dc-current-num" id="dc-current-num">01</span>
+                <span class="dc-separator">/</span>
+                <span class="dc-total-num">06</span>
+              </div>
+              <h3 class="dc-project-name" id="dc-project-name">AI-powered image background removal tool</h3>
+              <p class="dc-project-desc" id="dc-project-desc">A clean, simple tool that removes backgrounds from images — making photo editing accessible to everyone.</p>
+              <div class="dc-project-tags" id="dc-project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">AI</span>
+                <span class="project-tag">Image Processing</span>
+              </div>
+              <a class="dc-project-link" id="dc-project-link" href="https://github.com/rahatislamayon/Background-remover" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+
+            <a class="view-all-link" href="https://github.com/rahatislamayon?tab=repositories" target="_blank"
+              rel="noopener noreferrer" style="margin-top: 32px; display: inline-block;">View all repos ↗</a>
+          </div>
+
+          <!-- Right: Diagonal carousel -->
+          <div class="dc-carousel-viewport" id="dc-carousel-viewport" role="region" aria-roledescription="carousel" aria-label="Project showcase carousel">
+            <div class="dc-carousel-track" id="dc-carousel-track">
+              <div class="dc-slide" data-index="0">
+                <img src="images/project-bg-remover.png" alt="Background Remover Tool" draggable="false" loading="lazy">
+              </div>
+              <div class="dc-slide" data-index="1">
+                <img src="images/project-info-mask.png" alt="Info Mask Privacy Tool" draggable="false" loading="lazy">
+              </div>
+              <div class="dc-slide" data-index="2">
+                <img src="images/project-text-to-image.png" alt="Text to Image AI Generator" draggable="false" loading="lazy">
+              </div>
+              <div class="dc-slide" data-index="3">
+                <img src="images/project-tuition-calc.png" alt="UIU Tuition Calculator" draggable="false" loading="lazy">
+              </div>
+              <div class="dc-slide" data-index="4">
+                <img src="images/project-youtube-android.png" alt="YouTube for Old Android" draggable="false" loading="lazy">
+              </div>
+              <div class="dc-slide" data-index="5">
+                <img src="images/project-python-code.png" alt="Python Code Collection" draggable="false" loading="lazy">
+              </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="dc-controls" id="dc-controls">
+              <button class="dc-btn dc-btn-prev" id="dc-prev" aria-label="Show previous project">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <div class="dc-dots" id="dc-dots">
+                <button class="dc-dot active" data-dot="0" aria-label="Show project 1" aria-current="true"></button>
+                <button class="dc-dot" data-dot="1" aria-label="Show project 2"></button>
+                <button class="dc-dot" data-dot="2" aria-label="Show project 3"></button>
+                <button class="dc-dot" data-dot="3" aria-label="Show project 4"></button>
+                <button class="dc-dot" data-dot="4" aria-label="Show project 5"></button>
+                <button class="dc-dot" data-dot="5" aria-label="Show project 6"></button>
+              </div>
+              <button class="dc-btn dc-btn-next" id="dc-next" aria-label="Show next project">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SKILLS ======== -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-label reveal">
+          <span class="section-num">03 / Skills</span>
+          <span class="section-title">Tech Stack</span>
+        </div>
+
+        <div class="skills-grid stagger-children">
+          <div class="skill-card">
+            <div class="skill-icon icon-python"><img src="images/python.png" alt="Python" class="skill-img"></div>
+            <div class="skill-name">Python</div>
+            <div class="skill-level">Proficient</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-java"><img src="images/java.png" alt="Java" class="skill-img"></div>
+            <div class="skill-name">Java</div>
+            <div class="skill-level">Proficient</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-js"><img src="images/javascript.png" alt="JavaScript" class="skill-img"></div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-level">Intermediate</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-html"><img src="images/html.png" alt="HTML & CSS" class="skill-img"></div>
+            <div class="skill-name">HTML & CSS</div>
+            <div class="skill-level">Proficient</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-cpp"><img src="images/cpp.png" alt="C / C++" class="skill-img"></div>
+            <div class="skill-name">C / C++</div>
+            <div class="skill-level">Intermediate</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-ml"><img src="images/ml.png" alt="Machine Learning" class="skill-img"></div>
+            <div class="skill-name">Machine Learning</div>
+            <div class="skill-level">Exploring</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-auto"><img src="images/automation.png" alt="Automation" class="skill-img"></div>
+            <div class="skill-name">Automation</div>
+            <div class="skill-level">Active</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon icon-git"><img src="images/git.png" alt="Git & GitHub" class="skill-img"></div>
+            <div class="skill-name">Git & GitHub</div>
+            <div class="skill-level">Daily Driver</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== LIFE / GUITAR ======== -->
+    <section class="life" id="life">
+      <div class="container">
+        <div class="section-label reveal">
+          <span class="section-num">04 / Life</span>
+          <span class="section-title">Beyond the Code</span>
+        </div>
+
+        <div class="life-grid">
+          <div class="life-image-wrapper reveal">
+            <img src="images/cycling-hero.jpg" alt="Bikes parked against a wall on a misty morning ride"
+              class="life-image" loading="lazy">
+            <div class="life-image-badge">
+              <span class="dot"></span>
+              <span>Cycling · Weekends · Freedom</span>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <p class="life-quote">
+              "Every line of code brings me one step closer to solving real-world problems. And every weekend ride
+              brings me one step closer to understanding the world around me."
+            </p>
+            <p style="font-size: 15px; color: var(--muted); line-height: 1.65; margin-bottom: 24px;">
+              When I'm not writing code, I'm out on my bicycle exploring the countryside. Cycling and programming share
+              the same DNA — endurance, focus, and the thrill of pushing past your limits. Both require patience,
+              consistency, and the willingness to keep going when the road gets tough.
+            </p>
+            <p style="font-size: 15px; color: var(--muted); line-height: 1.65;">
+              From Bangladesh 🇧🇩, currently based at United International University, building the future one commit
+              at a time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       FOOTER / CONTACT
+       ======================================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-cta-grid reveal">
+        <h2 class="footer-heading">
+          Got an <span class="accent">interesting idea?</span><br>
+          Let's build it together.
+        </h2>
+
+        <div>
+          <p class="footer-desc">
+            I'm always open to conversations about technology, collaboration, and creative projects — especially the
+            kind that push boundaries. I read every message.
+          </p>
+          <a href="mailto:rahatislamayon@gmail.com" class="footer-email magnetic-btn">rahatislamayon@gmail.com →</a>
+
+          <nav class="glass-dock" aria-label="Social links">
+            <a href="https://github.com/rahatislamayon" class="dock-item" data-title="GitHub" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="dock-icon">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/md-rahat-islam-ayon-04755b2a6/" class="dock-item" data-title="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="dock-icon">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+            <a href="https://x.com/Rahatislamayon_" class="dock-item" data-title="X" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="dock-icon">
+                <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/RAHATIslamAYON" class="dock-item" data-title="Facebook" target="_blank" rel="noopener noreferrer">
+               <svg viewBox="0 0 24 24" fill="currentColor" class="dock-icon">
+                <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+              </svg>
+            </a>
+            <a href="mailto:rahatislamayon@gmail.com" class="dock-item" data-title="Email">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="dock-icon">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="reveal" style="max-width: 600px; margin-bottom: 64px;">
+        <h3 style="font-size: 20px; font-weight: 500; margin-bottom: 24px; letter-spacing: -0.02em;">Or drop me a
+          message:</h3>
+        <form id="contact-form" style="display: flex; flex-direction: column; gap: 16px;">
+          <input type="text" id="contact-name" placeholder="Your Name" required
+            style="padding: 14px 18px; background: var(--bg-card); border: 1px solid var(--hair); color: var(--fg); font-size: 14px; font-family: var(--font-sans); outline: none; transition: border-color 0.3s ease;"
+            onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--hair)'">
+          <input type="email" id="contact-email" placeholder="Your Email" required
+            style="padding: 14px 18px; background: var(--bg-card); border: 1px solid var(--hair); color: var(--fg); font-size: 14px; font-family: var(--font-sans); outline: none; transition: border-color 0.3s ease;"
+            onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--hair)'">
+          <textarea id="contact-message" placeholder="Your Message" required rows="5"
+            style="padding: 14px 18px; background: var(--bg-card); border: 1px solid var(--hair); color: var(--fg); font-size: 14px; font-family: var(--font-sans); outline: none; resize: vertical; transition: border-color 0.3s ease;"
+            onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--hair)'"></textarea>
+          <button type="submit" id="contact-submit"
+            style="padding: 14px 28px; background: transparent; border: 1px solid var(--fg); color: var(--fg); font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s ease; align-self: flex-start;"
+            onmouseover="this.style.background='var(--fg)'; this.style.color='var(--bg)';"
+            onmouseout="this.style.background='transparent'; this.style.color='var(--fg)';">
+            Send Message →
+          </button>
+        </form>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom reveal">
+        <div>
+          <div class="footer-copy">© 2026 Rahat Islam Ayon</div>
+          <div class="footer-copy-sub">Built in Bangladesh. Code, creativity, and cycling.</div>
+        </div>
+        <div>
+          <div class="footer-col-title">Projects</div>
+          <div class="footer-col-links">
+            <a href="https://github.com/rahatislamayon/Background-remover" target="_blank">Background Remover</a>
+            <a href="https://github.com/rahatislamayon/info-mask" target="_blank">Info Mask</a>
+            <a href="https://github.com/rahatislamayon/Text-to-image-generating-aiAI." target="_blank">Text to Image
+              AI</a>
+            <a href="https://github.com/rahatislamayon/TuitionCalculator_uiu" target="_blank">Tuition Calculator</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Connect</div>
+          <div class="footer-col-links">
+            <a href="https://github.com/rahatislamayon" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/md-rahat-islam-ayon-04755b2a6/" target="_blank">LinkedIn</a>
+            <a href="https://x.com/Rahatislamayon_" target="_blank">X (Twitter)</a>
+            <a href="https://www.facebook.com/RAHATIslamAYON" target="_blank">Facebook</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">More</div>
+          <div class="footer-col-links">
+            <a href="mailto:rahatislamayon@gmail.com">Email</a>
+            <a href="#home">Back to Top</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lenis@1.1.0/dist/lenis.min.js"></script>
+  <script src="wireframe-bg.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

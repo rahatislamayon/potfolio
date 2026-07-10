@@ -1,0 +1,19 @@
+# ==========================================
+# Cloudflare Pages — Exclude from deployment
+# ==========================================
+# IDE / tool helper directories (contain TypeScript)
+.ui-ux-pro-max-skill/
+.qodo/
+.gemini/
+
+# Development files not part of the website
+*.txt
+IMG-20241220-WA0007.jpg
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+node_modules/
