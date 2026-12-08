@@ -315,5 +315,9 @@
     }
   }
 
-  requestAnimationFrame(animate);
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(() => requestAnimationFrame(animate), { timeout: 300 });
+  } else {
+    setTimeout(() => requestAnimationFrame(animate), 120);
+  }
 })();

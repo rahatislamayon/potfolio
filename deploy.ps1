@@ -30,15 +30,29 @@ Copy-Item (Join-Path $src "index.html")      $dist
 Copy-Item (Join-Path $src "style.css")        $dist
 Copy-Item (Join-Path $src "script.js")        $dist
 Copy-Item (Join-Path $src "wireframe-bg.js")  $dist
+Copy-Item (Join-Path $src "content.json")     $dist
+Copy-Item (Join-Path $src "robots.txt")       $dist
+Copy-Item (Join-Path $src "sitemap.xml")      $dist
 
-# Copy images directory
-Copy-Item (Join-Path $src "images") (Join-Path $dist "images") -Recurse
+# Copy directories
+Copy-Item (Join-Path $src "projects") (Join-Path $dist "projects") -Recurse
+
+# Copy only used web images (.webp and favicons) to keep dist/ ultra-fast
+$distImages = Join-Path $dist "images"
+New-Item -ItemType Directory -Path $distImages | Out-Null
+Get-ChildItem (Join-Path $src "images") -File | Where-Object {
+    $_.Extension -eq ".webp" -or $_.Name -in @("favicon.ico", "favicon-32x32.png", "apple-touch-icon.png")
+} | Copy-Item -Destination $distImages
 
 Write-Host ""
 Write-Host "   index.html"        -ForegroundColor Green
 Write-Host "   style.css"         -ForegroundColor Green
 Write-Host "   script.js"         -ForegroundColor Green
 Write-Host "   wireframe-bg.js"   -ForegroundColor Green
+Write-Host "   content.json"      -ForegroundColor Green
+Write-Host "   robots.txt"        -ForegroundColor Green
+Write-Host "   sitemap.xml"       -ForegroundColor Green
+Write-Host "   projects/"         -ForegroundColor Green
 Write-Host "   images/"           -ForegroundColor Green
 
 # Summary

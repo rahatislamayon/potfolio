@@ -8,8 +8,8 @@
   --bg-card: rgba(255, 255, 255, 0.03);
   --fg: #f5f1ea;
   --fg-2: #e8e2d8;
-  --muted: #8a8478;
-  --muted-2: #5c574e;
+  --muted: #a0998c;
+  --muted-2: #8f887b;
   --accent: #c9a84c;
   --accent-2: #e6c55e;
   --hair: rgba(255, 255, 255, 0.08);
@@ -30,6 +30,189 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   --ease-elastic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  /* View Transitions */
+  --vt-duration: 0.9s;
+  --vt-ease: var(--ease-out);
+}
+
+/* ============================================
+   VIEW TRANSITIONS — Morph / Dolly Zoom Animations
+   ============================================ */
+@media (prefers-reduced-motion: no-preference) {
+  /* Disable default cross-fade */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  /* Morph transition for project cards → project detail */
+  ::view-transition-group(project-card) {
+    animation-duration: var(--vt-duration);
+    animation-timing-function: var(--vt-ease);
+  }
+
+  ::view-transition-image-pair(project-card) {
+    animation-duration: var(--vt-duration);
+    animation-timing-function: var(--vt-ease);
+  }
+
+  ::view-transition-old(project-card) {
+    animation: vt-morph-out var(--vt-duration) var(--vt-ease);
+  }
+
+  ::view-transition-new(project-card) {
+    animation: vt-morph-in var(--vt-duration) var(--vt-ease);
+  }
+
+  @keyframes vt-morph-out {
+    from {
+      opacity: 1;
+      transform: scale(1);
+      filter: blur(0);
+    }
+    to {
+      opacity: 0;
+      transform: scale(0.95);
+      filter: blur(8px);
+    }
+  }
+
+  @keyframes vt-morph-in {
+    from {
+      opacity: 0;
+      transform: scale(1.05);
+      filter: blur(8px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+      filter: blur(0);
+    }
+  }
+
+  /* Hero image transition (dolly zoom feel) */
+  ::view-transition-group(hero-image) {
+    animation-duration: var(--vt-duration);
+    animation-timing-function: var(--vt-ease);
+  }
+
+  ::view-transition-old(hero-image) {
+    animation: vt-hero-out var(--vt-duration) var(--vt-ease);
+  }
+
+  ::view-transition-new(hero-image) {
+    animation: vt-hero-in var(--vt-duration) var(--vt-ease);
+  }
+
+  @keyframes vt-hero-out {
+    from { opacity: 1; transform: scale(1); filter: blur(0); }
+    to { opacity: 0; transform: scale(1.08); filter: blur(12px); }
+  }
+
+  @keyframes vt-hero-in {
+    from { opacity: 0; transform: scale(0.92); filter: blur(12px); }
+    to { opacity: 1; transform: scale(1); filter: blur(0); }
+  }
+
+  /* Content fade for non-morphing elements */
+  ::view-transition-group(content-fade) {
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+  }
+
+  ::view-transition-old(content-fade) {
+    animation: vt-fade-out 0.5s ease-out;
+  }
+
+  ::view-transition-new(content-fade) {
+    animation: vt-fade-in 0.5s ease-out 0.2s both;
+  }
+
+  @keyframes vt-fade-out {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(-20px); filter: blur(4px); }
+  }
+
+  @keyframes vt-fade-in {
+    from { opacity: 0; transform: translateY(20px); filter: blur(4px); }
+    to { opacity: 1; transform: translateY(0); filter: blur(0); }
+  }
+
+  /* Nav transition */
+  ::view-transition-group(nav) {
+    animation-duration: 0.4s;
+    animation-timing-function: var(--ease-out);
+  }
+
+  ::view-transition-old(nav) {
+    animation: vt-nav-out 0.4s var(--ease-out);
+  }
+
+  ::view-transition-new(nav) {
+    animation: vt-nav-in 0.4s var(--ease-out);
+  }
+
+  @keyframes vt-nav-out {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(-100%); }
+  }
+
+  @keyframes vt-nav-in {
+    from { opacity: 0; transform: translateY(-100%); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Fallback for browsers without View Transitions API */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Page loading state for smooth entry */
+.page-loading {
+  opacity: 0;
+}
+
+.page-loaded .page-loading {
+  animation: pageEntry 0.8s var(--ease-out) forwards;
+}
+
+@keyframes pageEntry {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* Shared element styles for morph */
+.project-card-link {
+  view-transition-name: project-card;
+  contain: paint;
+}
+
+.project-hero-image {
+  view-transition-name: hero-image;
+  contain: paint;
+}
+
+.main-content {
+  view-transition-name: content-fade;
+}
+
+.site-nav {
+  view-transition-name: nav;
 }
 
 /* ============================================
@@ -1174,6 +1357,26 @@ button {
   color: var(--accent);
 }
 
+.dc-project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.dc-project-details-btn {
+  background: var(--accent-2);
+  border-color: var(--accent-2);
+  color: #0d0d0d;
+  font-weight: 600;
+}
+
+.dc-project-details-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0d0d0d;
+}
+
 .dc-project-link {
   display: inline-flex;
   align-items: center;
@@ -1207,7 +1410,27 @@ button {
 .dc-project-info.transitioning .dc-project-name,
 .dc-project-info.transitioning .dc-project-desc,
 .dc-project-info.transitioning .dc-project-tags,
-.dc-project-info.transitioning .dc-project-link {
+.dc-project-info.transitioning .dc-project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.dc-project-details-btn {
+  background: var(--accent-2);
+  border-color: var(--accent-2);
+  color: #0d0d0d;
+  font-weight: 600;
+}
+
+.dc-project-details-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0d0d0d;
+}
+
+.dc-project-link {
   opacity: 0;
   transform: translateY(10px);
 }
@@ -1247,6 +1470,7 @@ button {
 
 .dc-slide img {
   width: 100%;
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 16px;
@@ -1533,6 +1757,7 @@ button {
 /* Parallax-style subtle float on the image */
 .life-image {
   width: 100%;
+  height: auto;
   aspect-ratio: 3/2;
   object-fit: cover;
   filter: sepia(10%);
@@ -1899,6 +2124,21 @@ button {
   opacity: 0.35;
 }
 
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent) !important;
+}
+
+.contact-form input.input-invalid,
+.contact-form input.input-invalid:focus {
+  border-color: #e06c75 !important;
+}
+
+.contact-form button[type="submit"]:hover:not(:disabled) {
+  background: var(--fg) !important;
+  color: var(--bg) !important;
+}
+
 /* ============================================
    RESPONSIVE
    ============================================ */
@@ -2149,7 +2389,27 @@ button {
     margin-bottom: 14px;
   }
 
-  .dc-project-link {
+  .dc-project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.dc-project-details-btn {
+  background: var(--accent-2);
+  border-color: var(--accent-2);
+  color: #0d0d0d;
+  font-weight: 600;
+}
+
+.dc-project-details-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0d0d0d;
+}
+
+.dc-project-link {
     padding: 10px 20px;
     font-size: 13px;
   }
@@ -2294,5 +2554,68 @@ button {
 
   .scroll-progress {
     display: none;
+  }
+}
+
+/* ============================================
+   PROJECT PAGE TRANSITION (Dolly Zoom & Morph)
+   ============================================ */
+@view-transition {
+  navigation: auto;
+}
+
+@keyframes vtDollyOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.06);
+    filter: blur(6px);
+  }
+}
+
+@keyframes vtDollyIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+::view-transition-old(root) {
+  animation: vtDollyOut 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+::view-transition-new(root) {
+  animation: vtDollyIn 0.44s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+body.is-navigating-project {
+  opacity: 0;
+  transform: scale(1.06);
+  filter: blur(6px);
+  transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+              filter 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+  body.is-navigating-project {
+    transition: none;
+    transform: none;
+    filter: none;
   }
 }

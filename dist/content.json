@@ -1,0 +1,134 @@
+{
+  "_meta": {
+    "version": 1,
+    "lastUpdated": "",
+    "description": "Editable content for Rahat Islam Ayon's portfolio. Edit via admin panel."
+  },
+  "hero": {
+    "status": "CS Student at UIU — Open to opportunities",
+    "heading_line1": "Human.",
+    "heading_line2": "Learner.",
+    "heading_typewriter": ["Cyclist.", "Java Dev.", "AI Builder.", "Problem Solver."],
+    "description": "Passionate about building software that solves real-world problems. Exploring Python, Java, AI, and web technologies — one project at a time.",
+    "photo": "images/rahat-avatar.webp",
+    "stats": [
+      { "value": "18+", "label": "Repositories" },
+      { "value": "83+", "label": "Contributions" },
+      { "value": "5+", "label": "Languages" }
+    ]
+  },
+  "about": {
+    "cards": [
+      {
+        "label": "Background",
+        "title": "CS Student at United International University",
+        "text": "I'm a dedicated Computer Science student from Bangladesh with a strong passion for software development, AI, and problem-solving. I love creating innovative solutions to real-world problems and continuously learning new technologies.",
+        "iconLabel": "Background"
+      },
+      {
+        "label": "Focus Areas",
+        "title": "Building practical tools with Python, Java & Web Tech",
+        "text": "From AI-powered image generators to browser extensions that mask sensitive data — I build projects that people can actually use. Currently diving deeper into machine learning and automation workflows.",
+        "iconLabel": "Focus"
+      },
+      {
+        "label": "Currently",
+        "title": "Learning & Building",
+        "text": "Exploring advanced Python, Java design patterns, and web frameworks while shipping side projects every month.",
+        "iconLabel": "Currently"
+      },
+      {
+        "label": "Interests",
+        "title": "AI & Automation",
+        "text": "Text-to-image generation, background removal tools, and building smarter workflows with code.",
+        "iconLabel": "AI"
+      },
+      {
+        "label": "Beyond Code",
+        "title": "Cycling & Outdoors",
+        "text": "On weekends, you'll find me out on my bike exploring the countryside — it clears my mind and keeps the creativity flowing.",
+        "iconLabel": "Cycling"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "AI-powered image background removal tool",
+      "desc": "A clean, simple tool that removes backgrounds from images — making photo editing accessible to everyone.",
+      "tags": ["HTML", "AI", "Image Processing"],
+      "url": "https://github.com/rahatislamayon/Background-remover",
+      "detailsUrl": "projects/background-remover.html",
+      "image": "images/project-bg-remover.webp"
+    },
+    {
+      "name": "Hide sensitive information in text instantly",
+      "desc": "A privacy-first tool that masks personal data in text — keeping your sensitive information safe.",
+      "tags": ["JavaScript", "Security", "Privacy"],
+      "url": "https://github.com/rahatislamayon/info-mask",
+      "detailsUrl": "projects/info-mask.html",
+      "image": "images/project-info-mask.webp"
+    },
+    {
+      "name": "Generate images from text using AI",
+      "desc": "An AI-powered text-to-image generator that transforms words into visual art — exploring the frontier of generative AI.",
+      "tags": ["HTML", "AI", "Generative"],
+      "url": "https://github.com/rahatislamayon/Text-to-image-generating-aiAI.",
+      "detailsUrl": "projects/text-to-image-ai.html",
+      "image": "images/project-text-to-image.webp"
+    },
+    {
+      "name": "UIU tuition fee calculator for students",
+      "desc": "A practical Java-based tool that helps UIU students calculate their tuition fees quickly and accurately.",
+      "tags": ["Java", "Calculator", "UIU"],
+      "url": "https://github.com/rahatislamayon/TuitionCalculator_uiu",
+      "detailsUrl": "projects/uiu-tuition-calculator.html",
+      "image": "images/project-tuition-calc.webp"
+    },
+    {
+      "name": "YouTube support for legacy Android devices",
+      "desc": "Bringing YouTube back to older Android devices — because everyone deserves access to content.",
+      "tags": ["Android", "Legacy", "Media"],
+      "url": "https://github.com/rahatislamayon/youtube-for-old-android",
+      "detailsUrl": "projects/youtube-for-old-android.html",
+      "image": "images/project-youtube-android.webp"
+    },
+    {
+      "name": "A growing collection of Python solutions",
+      "desc": "Practice codes, algorithms, and experiments — documenting the journey of learning Python one script at a time.",
+      "tags": ["Python", "Algorithms", "Practice"],
+      "url": "https://github.com/rahatislamayon/python-code",
+      "detailsUrl": "projects/python-code.html",
+      "image": "images/project-python-code.webp"
+    }
+  ],
+  "skills": [
+    { "name": "Python", "level": "Proficient", "icon": "images/python.webp" },
+    { "name": "Java", "level": "Proficient", "icon": "images/java.webp" },
+    { "name": "JavaScript", "level": "Intermediate", "icon": "images/javascript.webp" },
+    { "name": "HTML & CSS", "level": "Proficient", "icon": "images/html.webp" },
+    { "name": "C / C++", "level": "Intermediate", "icon": "images/cpp.webp" },
+    { "name": "Machine Learning", "level": "Exploring", "icon": "images/ml.webp" },
+    { "name": "Automation", "level": "Active", "icon": "images/automation.webp" },
+    { "name": "Git & GitHub", "level": "Daily Driver", "icon": "images/git.webp" }
+  ],
+  "life": {
+    "image": "images/cycling-hero.webp",
+    "imageBadge": "Cycling · Weekends · Freedom",
+    "quote": "\"Every line of code brings me one step closer to solving real-world problems. And every weekend ride brings me one step closer to understanding the world around me.\"",
+    "paragraph1": "When I'm not writing code, I'm out on my bicycle exploring the countryside. Cycling and programming share the same DNA — endurance, focus, and the thrill of pushing past your limits. Both require patience, consistency, and the willingness to keep going when the road gets tough.",
+    "paragraph2": "From Bangladesh 🇧🇩, currently based at United International University, building the future one commit at a time."
+  },
+  "contact": {
+    "heading_accent": "interesting idea?",
+    "heading_rest": "Let's build it together.",
+    "description": "I'm always open to conversations about technology, collaboration, and creative projects — especially the kind that push boundaries. I read every message.",
+    "email": "rahatislamayon@gmail.com",
+    "web3formsKey": ""
+  },
+  "social": {
+    "github": "https://github.com/rahatislamayon",
+    "linkedin": "https://www.linkedin.com/in/md-rahat-islam-ayon-04755b2a6/",
+    "twitter": "https://x.com/Rahatislamayon_",
+    "facebook": "https://www.facebook.com/RAHATIslamAYON"
+  }
+}
